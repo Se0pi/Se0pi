@@ -132,6 +132,7 @@ Python과 Rust를 기반으로 API, 스크래핑, 자동화, 멀티에이전트 
 <a href="https://seoharo.kro.kr/"><img src="https://img.shields.io/badge/Website-seoharo.kro.kr-39FF14?style=flat-square&labelColor=080808" alt="Website" /></a>
 <a href="https://www.figma.com/@seoharo"><img src="https://img.shields.io/badge/Figma-@seoharo-F24E1E?style=flat-square&labelColor=080808&logo=figma&logoColor=white" alt="Figma" /></a>
 <a href="https://www.instagram.com/tooday.zip/"><img src="https://img.shields.io/badge/Instagram-@tooday.zip-E4405F?style=flat-square&labelColor=080808&logo=instagram&logoColor=white" alt="Instagram" /></a>
+<a href="https://www.linkedin.com/in/%ED%95%98%EB%A3%A8-%EC%84%9C-906383419/"><img src="https://img.shields.io/badge/LinkedIn-%EC%84%9C%ED%95%98%EB%A3%A8-0A66C2?style=flat-square&labelColor=080808&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:seoharo0111@gmail.com"><img src="https://img.shields.io/badge/Email-seoharo0111%40gmail.com-FFD600?style=flat-square&labelColor=080808&logo=gmail&logoColor=white" alt="Email" /></a>
 
 <br />
