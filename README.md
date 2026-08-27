@@ -37,8 +37,9 @@ I am a Seoul-based **multi-project founder** building independent brands and dig
 | **RoFolder** | **CEO** · 청소년·청년 창업과 네트워킹을 위한 커뮤니티를 기획하고 운영합니다. / Building a community for young founders and creators. |
 | **Limited™** | **Founder** · 무료 에셋과 디지털 리소스를 큐레이션·배포하는 브랜드를 만들고 운영합니다. / Founded a resource distribution brand for creators. |
 | **LUXERET** | **Marketer** · 브랜드 메시지, 채널 운영, 유저 커뮤니케이션을 통해 성장을 만듭니다. / Working on brand growth and community-facing marketing. |
+| **Return** | **Marketer** · 서비스 마케팅 전략 수립 및 유저 유입 최적화에 기여합니다. / Contributing to marketing strategy and user acquisition. |
 | **Ku:/ Studio** | **Creative Member** · 크리에이티브 방향성과 브랜드 비주얼을 설계합니다. / Contributing to creative direction and visual identity. |
-| **Independent Projects** | **Founder · Builder** · 로폴더, Limited™, VOIDRA, Cokform, 하루.zip, MindWeb, Return, Discord 보안 봇 등 독립 프로젝트를 설계·개발합니다. / Building a portfolio of independent brands, tools, and services. |
+| **Independent Projects** | **Founder · Builder** · 로폴더, Limited™, VOIDRA, Cokform, 하루.zip, MindWeb, Discord 보안 봇 등 독립 프로젝트를 설계·개발합니다. / Building a portfolio of independent brands, tools, and services. |
 
 <br />
 
@@ -54,7 +55,7 @@ I am a Seoul-based **multi-project founder** building independent brands and dig
 
 ### 03. 시스템을 연결합니다 · **I connect systems**
 
-Python과 Rust를 기반으로 API, 스크래핑, 자동화, 멀티에이전트 구조를 연결합니다. 반복 업무는 줄이고, 브랜드와 프로젝트가 독립적으로 성장할 수 있는 구조를 만듭니다.
+Python을 기반으로 API, 스크래핑, 자동화, 멀티에이전트 구조를 연결합니다. 반복 업무는 줄이고, 브랜드와 프로젝트가 독립적으로 성장할 수 있는 구조를 만듭니다.
 
 <br />
 
@@ -69,7 +70,6 @@ Python과 Rust를 기반으로 API, 스크래핑, 자동화, 멀티에이전트 
 
 **Build**  
 <img src="https://img.shields.io/badge/Python-111111?style=flat-square&logo=python&logoColor=3776AB" />
-<img src="https://img.shields.io/badge/Rust-111111?style=flat-square&logo=rust&logoColor=DEA584" />
 <img src="https://img.shields.io/badge/TypeScript-111111?style=flat-square&logo=typescript&logoColor=3178C6" />
 <img src="https://img.shields.io/badge/React-111111?style=flat-square&logo=react&logoColor=61DAFB" />
 
@@ -92,7 +92,8 @@ Python과 Rust를 기반으로 API, 스크래핑, 자동화, 멀티에이전트 
 | **VOIDRA** | 실험적인 브랜드·디지털 프로젝트 / An experimental brand and digital playground |
 | **Cokform** | 문제를 구조화하고 해결하는 제품 실험 / Product experiments for structured problem solving |
 | **하루.zip** | 개인 작업과 기록을 압축해 보여주는 아카이브 / A compact archive of works and ideas |
-| **MindWeb · Return** | 웹 기반 경험과 생산성 도구 / Web-based experiences and productivity tools |
+| **MindWeb** | 웹 기반의 새로운 사용자 경험 실험 / Experiments in new web-based user experiences |
+| **Return** | 마케터로 참여 중인 서비스 프로젝트 / Service project participating as a marketer |
 | **Discord Security Bot** | 커뮤니티 운영을 위한 자동화·보안 도구 / Automation and security tooling for communities |
 
 <br />
