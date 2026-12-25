@@ -83,18 +83,18 @@ Currently building **Nully** — a private, local-first AI agent in Rust — alo
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Se0pi&show_icons=true&hide=stars,issues&hide_rank=true&hide_border=true&border_radius=12&bg_color=161B22&title_color=E6EDF3&icon_color=E6EDF3&text_color=8B949E" />
-  <img height="165" alt="Se0pi GitHub stats" src="https://github-readme-stats.vercel.app/api?username=Se0pi&show_icons=true&hide=stars,issues&hide_rank=true&hide_border=true&border_radius=12&bg_color=F6F8FA&title_color=1F2328&icon_color=1F2328&text_color=57606A" />
+  <img height="165" alt="Se0pi GitHub stats" src="https://github-readme-stats.vercel.app/api?username=Se0pi&show_icons=true&hide=stars,issues&hide_rank=true&hide_border=true&border_radius=12&bg_color=00000000&title_color=6E7681&icon_color=6E7681&text_color=6E7681" />
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Se0pi&layout=compact&langs_count=5&hide_border=true&border_radius=12&bg_color=161B22&title_color=E6EDF3&text_color=8B949E" />
-  <img height="165" alt="Se0pi top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Se0pi&layout=compact&langs_count=5&hide_border=true&border_radius=12&bg_color=F6F8FA&title_color=1F2328&text_color=57606A" />
+  <img height="165" alt="Se0pi top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Se0pi&layout=compact&langs_count=5&hide_border=true&border_radius=12&bg_color=00000000&title_color=6E7681&text_color=6E7681" />
 </picture>
 
 <br />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Se0pi&hide_border=true&border_radius=12&background=161B22&ring=E6EDF3&fire=E6EDF3&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=8B949E&sideLabels=8B949E&dates=6E7681" />
-  <img width="495" alt="Se0pi GitHub streak" src="https://streak-stats.demolab.com?user=Se0pi&hide_border=true&border_radius=12&background=F6F8FA&ring=1F2328&fire=1F2328&currStreakNum=1F2328&sideNums=1F2328&currStreakLabel=57606A&sideLabels=57606A&dates=8B949E" />
+  <img width="495" alt="Se0pi GitHub streak" src="https://streak-stats.demolab.com?user=Se0pi&hide_border=true&border_radius=12&background=00000000&ring=6E7681&fire=6E7681&currStreakNum=6E7681&sideNums=6E7681&currStreakLabel=6E7681&sideLabels=6E7681&dates=8B949E" />
 </picture>
 
 </div>
