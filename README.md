@@ -1,126 +1,98 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080808,60:141414,100:39FF14&height=190&section=header&text=SEO%20HARO&fontSize=54&fontColor=FFFFFF&fontAlignY=38&desc=DESIGN%20%C2%B7%20SYSTEMS%20%C2%B7%20BRANDS&descAlignY=63&descSize=15&animation=fadeIn" width="100%" />
+# SEOPI
 
-# 서하루 · SEOHARO
+**Brand Designer · Developer · Entrepreneur**
 
-### **1인 창업가 · 브랜드 디자이너 · 시스템 빌더**
-### **Solo Founder · Brand Designer · System Builder**
-
-<a href="https://seoharo.kro.kr/"><img src="https://img.shields.io/badge/PORTFOLIO-080808?style=for-the-badge&logo=googlechrome&logoColor=39FF14" alt="Portfolio" /></a>
-<a href="https://github.com/haroseo"><img src="https://img.shields.io/badge/GITHUB-080808?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub" /></a>
-<a href="mailto:seoharo0111@gmail.com"><img src="https://img.shields.io/badge/CONTACT-080808?style=for-the-badge&logo=gmail&logoColor=FFD600" alt="Contact" /></a>
+아이디어를 브랜드로, 브랜드를 실제로 작동하는 시스템으로 만듭니다.
+Building brands, web products, and local-first AI agents.
 
 <br />
-<br />
 
-> **아이디어를 브랜드로, 브랜드를 서비스로, 서비스를 시스템으로.**
->
-> *Turning ideas into brands, brands into products, and products into systems.*
+<a href="https://seoharo.kro.kr/"><img src="https://img.shields.io/badge/Portfolio-111111?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+<a href="https://github.com/haroseo"><img src="https://img.shields.io/badge/GitHub-111111?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://www.linkedin.com/in/%ED%95%98%EB%A3%A8-%EC%84%9C-906383419/"><img src="https://img.shields.io/badge/LinkedIn-111111?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:seoharo0111@gmail.com"><img src="https://img.shields.io/badge/Email-111111?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 
 </div>
 
 ---
 
-## `NOW` · 지금의 서하루
+## `NOW`
 
-서울을 기반으로 여러 독립 브랜드와 디지털 프로젝트를 동시에 운영하는 **멀티 프로젝트 창업가**입니다. 디자인으로 방향을 잡고, 마케팅으로 유저를 모으고, 코드로 실제 작동하는 서비스를 만듭니다.
+**브랜드 디자인, 웹 제품, 로컬 우선 AI 에이전트**를 만듭니다. 디자인으로 방향을 잡고, 코드로 직접 빌드하고, 실제로 작동하는 시스템으로 마무리합니다.
 
-I am a Seoul-based **multi-project founder** building independent brands and digital products. I connect **visual direction, growth strategy, and software engineering** to turn ideas into working systems.
+I design brands, build web products, and create local-first AI agents — from visual direction to working systems.
 
-<br />
+## `WHAT I DO`
 
-## `CAREER` · 주요 경력
-
-| Period / Area | Role & Impact |
+|  |  |
 |:--|:--|
-| **RoFolder** | **CEO** · 청소년·청년 창업과 네트워킹을 위한 커뮤니티를 기획하고 운영합니다. / Building a community for young founders and creators. |
-| **Limited™** | **Founder** · 무료 에셋과 디지털 리소스를 큐레이션·배포하는 브랜드를 만들고 운영합니다. / Founded a resource distribution brand for creators. |
-| **LUXERET** | **Marketer** · 브랜드 메시지, 채널 운영, 유저 커뮤니케이션을 통해 성장을 만듭니다. / Working on brand growth and community-facing marketing. |
-| **Return** | **Marketer** · 서비스 마케팅 전략 수립 및 유저 유입 최적화에 기여합니다. / Contributing to marketing strategy and user acquisition. |
-| **Ku:/ Studio** | **Creative Member** · 크리에이티브 방향성과 브랜드 비주얼을 설계합니다. / Contributing to creative direction and visual identity. |
-| **Independent Projects** | **Founder · Builder** · 로폴더, Limited™, VOIDRA, Cokform, 하루.zip, MindWeb, Discord 보안 봇 등 독립 프로젝트를 설계·개발합니다. / Building a portfolio of independent brands, tools, and services. |
+| **01 · Brand** | 브랜드 아이덴티티부터 말투, 화면, 경험까지 하나의 흐름으로 설계합니다. |
+| **02 · Product** | 웹 서비스와 도구를 기획하고, 배포하고, 피드백으로 다듬습니다. |
+| **03 · Systems** | 로컬 우선 AI 에이전트와 자동화로 반복을 줄이고 구조를 만듭니다. |
 
 <br />
 
-## `WHAT I DO` · 내가 만드는 것
+## `FEATURED` · 대표 프로젝트
 
-### 01. 브랜드를 설계합니다 · **I design brands**
+| Project | What it is | Link |
+|:--|:--|:--|
+| **Nully** | 로컬 우선 Rust AI 에이전트 (v2 · v3 — CDP / MCP / 5-day Recovery Vault) | `private` |
+| **Portfolio** | 브랜드·제품 포트폴리오 | [seoharo.kro.kr](https://seoharo.kro.kr/) |
+| **PackinWeb** | 웹 기능 허브 — 디자인 용어, 프롬프트, 도구를 한곳에 | [GitHub](https://github.com/haroseo/PackinWeb) |
+| **훈민정음 · 나랏말싸미** | 한글 타자 연습 웹 경험 | [훈민정음.kro.kr](https://xn--lg3by0shrak48b.kro.kr/) |
+| **Design-Pick** | 디자이너를 위한 큐레이션 컬러 팔레트 도구 | [designs.kro.kr](https://designs.kro.kr/) |
 
-브랜드의 첫인상부터 말투, 화면, 커뮤니티 경험까지 하나의 흐름으로 설계합니다. 로고만 만드는 디자인보다 **사람이 기억하고 다시 찾는 구조**를 중요하게 생각합니다.
+### Other Projects
 
-### 02. 서비스를 빌드합니다 · **I build products**
+| Project | One-line |
+|:--|:--|
+| **Design-Graphy** | 국내외 기업·대학의 디자인 가이드를 모은 레퍼런스 아카이브 |
+| **FormulaZIP** | 수학·과학 공식을 찾아보는 공식집 |
+| **INWIDE** | 영화 산업 회사 INWIDE 소개 사이트 |
+| **JobSearching** | 학생을 위한 직업 탐색·진로 안내 사이트 |
 
-웹 서비스, 자동화 도구, Discord 봇, 데이터 파이프라인을 직접 기획하고 구현합니다. 빠르게 만들고, 실제 유저에게 배포하고, 피드백을 받아 다시 고칩니다.
-
-### 03. 시스템을 연결합니다 · **I connect systems**
-
-Python을 기반으로 API, 스크래핑, 자동화, 멀티에이전트 구조를 연결합니다. 반복 업무는 줄이고, 브랜드와 프로젝트가 독립적으로 성장할 수 있는 구조를 만듭니다.
+**Past / Handed off** — `RoFolder` · `Limited™` (founded & handed off)
 
 <br />
 
-## `STACK` · 작업 스택
+## `STACK`
 
 <div align="center">
 
 **Design**  
-<img src="https://img.shields.io/badge/Figma-111111?style=flat-square&logo=figma&logoColor=F24E1E" />
-<img src="https://img.shields.io/badge/Brand%20Identity-111111?style=flat-square&logoColor=white" />
-<img src="https://img.shields.io/badge/UX%2FUI-111111?style=flat-square&logoColor=white" />
+<img src="https://img.shields.io/badge/Figma-111111?style=flat-square&logo=figma&logoColor=white" alt="Figma" />
+<img src="https://img.shields.io/badge/Brand%20Identity-111111?style=flat-square&logoColor=white" alt="Brand Identity" />
+<img src="https://img.shields.io/badge/UI%2FUX-111111?style=flat-square&logoColor=white" alt="UI/UX" />
 
 **Build**  
-<img src="https://img.shields.io/badge/Python-111111?style=flat-square&logo=python&logoColor=3776AB" />
-<img src="https://img.shields.io/badge/TypeScript-111111?style=flat-square&logo=typescript&logoColor=3178C6" />
-<img src="https://img.shields.io/badge/React-111111?style=flat-square&logo=react&logoColor=61DAFB" />
+<img src="https://img.shields.io/badge/Rust-111111?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
+<img src="https://img.shields.io/badge/TypeScript-111111?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+<img src="https://img.shields.io/badge/Python-111111?style=flat-square&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/React-111111?style=flat-square&logo=react&logoColor=white" alt="React" />
+<img src="https://img.shields.io/badge/HTML%2FCSS-111111?style=flat-square&logoColor=white" alt="HTML/CSS" />
 
-**Connect**  
-<img src="https://img.shields.io/badge/API%20Integration-111111?style=flat-square&logoColor=white" />
-<img src="https://img.shields.io/badge/Web%20Scraping-111111?style=flat-square&logoColor=white" />
-<img src="https://img.shields.io/badge/Automation-111111?style=flat-square&logoColor=39FF14" />
-<img src="https://img.shields.io/badge/Discord%20Bots-111111?style=flat-square&logo=discord&logoColor=5865F2" />
-
-</div>
-
-<br />
-
-## `PROJECTS` · 주요 프로젝트
-
-| Project | One-line |
-|:--|:--|
-| **RoFolder** | 창업과 협업을 연결하는 커뮤니티 / A community connecting young founders and creators |
-| **Limited™** | 크리에이터를 위한 디지털 리소스 브랜드 / A curated resource brand for creators |
-| **VOIDRA** | 실험적인 브랜드·디지털 프로젝트 / An experimental brand and digital playground |
-| **Cokform** | 문제를 구조화하고 해결하는 제품 실험 / Product experiments for structured problem solving |
-| **하루.zip** | 개인 작업과 기록을 압축해 보여주는 아카이브 / A compact archive of works and ideas |
-| **MindWeb** | 웹 기반의 새로운 사용자 경험 실험 / Experiments in new web-based user experiences |
-| **Return** | 마케터로 참여 중인 서비스 프로젝트 / Service project participating as a marketer |
-| **Discord Security Bot** | 커뮤니티 운영을 위한 자동화·보안 도구 / Automation and security tooling for communities |
-
-<br />
-
-## `PRINCIPLES` · 작업 원칙
-
-<div align="center">
-
-| 사용자 중심 | 빠른 실행 | 독립적인 구조 |
-|:--:|:--:|:--:|
-| **User-first** | **Ship fast** | **Build independent** |
-| 피드백에서 시작 | 만들고 배포하고 개선 | 브랜드별 데이터와 운영 분리 |
+**AI &amp; Systems**  
+<img src="https://img.shields.io/badge/Local--first%20AI-111111?style=flat-square&logoColor=white" alt="Local-first AI" />
+<img src="https://img.shields.io/badge/MCP-111111?style=flat-square&logoColor=white" alt="MCP" />
+<img src="https://img.shields.io/badge/CDP-111111?style=flat-square&logoColor=white" alt="CDP" />
+<img src="https://img.shields.io/badge/GitHub%20Actions-111111?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
 
 </div>
 
 <br />
 
-## `GITHUB` · 오픈소스와 기록
+## `GITHUB` · 기록
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=haroseo&show_icons=true&hide_border=true&bg_color=080808&title_color=39FF14&icon_color=FFD600&text_color=FFFFFF&count_private=true" height="165" alt="GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=haroseo&layout=compact&hide_border=true&bg_color=080808&title_color=39FF14&text_color=FFFFFF" height="165" alt="Top languages" />
+<img src="https://github-readme-stats.vercel.app/api?username=haroseo&show_icons=true&hide_border=true&bg_color=111111&title_color=FFFFFF&icon_color=FFFFFF&text_color=FFFFFF&count_private=true" height="165" alt="GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=haroseo&layout=compact&hide_border=true&bg_color=111111&title_color=FFFFFF&text_color=FFFFFF" height="165" alt="Top languages" />
 
 <br />
 
-<img src="https://streak-stats.demolab.com?user=haroseo&hide_border=true&background=080808&ring=39FF14&fire=FFD600&currStreakLabel=FFFFFF&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=888888" alt="GitHub streak" />
+<img src="https://streak-stats.demolab.com?user=haroseo&hide_border=true&background=111111&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=888888" alt="GitHub streak" />
 
 </div>
 
@@ -130,16 +102,16 @@ Python을 기반으로 API, 스크래핑, 자동화, 멀티에이전트 구조�
 
 <div align="center">
 
-<a href="https://seoharo.kro.kr/"><img src="https://img.shields.io/badge/Website-seoharo.kro.kr-39FF14?style=flat-square&labelColor=080808" alt="Website" /></a>
-<a href="https://www.figma.com/@seoharo"><img src="https://img.shields.io/badge/Figma-@seoharo-F24E1E?style=flat-square&labelColor=080808&logo=figma&logoColor=white" alt="Figma" /></a>
-<a href="https://www.instagram.com/tooday.zip/"><img src="https://img.shields.io/badge/Instagram-@tooday.zip-E4405F?style=flat-square&labelColor=080808&logo=instagram&logoColor=white" alt="Instagram" /></a>
-<a href="https://www.linkedin.com/in/%ED%95%98%EB%A3%A8-%EC%84%9C-906383419/"><img src="https://img.shields.io/badge/LinkedIn-%EC%84%9C%ED%95%98%EB%A3%A8-0A66C2?style=flat-square&labelColor=080808&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:seoharo0111@gmail.com"><img src="https://img.shields.io/badge/Email-seoharo0111%40gmail.com-FFD600?style=flat-square&labelColor=080808&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://seoharo.kro.kr/"><img src="https://img.shields.io/badge/Website-seoharo.kro.kr-111111?style=flat-square&labelColor=111111" alt="Website" /></a>
+<a href="https://www.figma.com/@seoharo"><img src="https://img.shields.io/badge/Figma-@seoharo-111111?style=flat-square&labelColor=111111&logo=figma&logoColor=white" alt="Figma" /></a>
+<a href="https://www.instagram.com/tooday.zip/"><img src="https://img.shields.io/badge/Instagram-@tooday.zip-111111?style=flat-square&labelColor=111111&logo=instagram&logoColor=white" alt="Instagram" /></a>
+<a href="https://www.linkedin.com/in/%ED%95%98%EB%A3%A8-%EC%84%9C-906383419/"><img src="https://img.shields.io/badge/LinkedIn-SEOPI-111111?style=flat-square&labelColor=111111&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:seoharo0111@gmail.com"><img src="https://img.shields.io/badge/Email-seoharo0111%40gmail.com-111111?style=flat-square&labelColor=111111&logo=gmail&logoColor=white" alt="Email" /></a>
 
 <br />
 <br />
 
-![Profile Views](https://komarev.com/ghpvc/?username=haroseo&color=39FF14&style=flat-square&label=PROFILE+VIEWS)
+![Profile Views](https://komarev.com/ghpvc/?username=haroseo&color=111111&style=flat-square&label=PROFILE+VIEWS)
 
 </div>
 
@@ -147,7 +119,7 @@ Python을 기반으로 API, 스크래핑, 자동화, 멀티에이전트 구조�
 
 <div align="center">
 
-<sub>© 2026 SEOHARO · Design · Marketing · Programming · Systems</sub>
+<sub>© 2026 SEOPI · Brand Designer · Developer · Entrepreneur</sub>
 
 </div>
 
