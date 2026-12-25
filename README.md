@@ -10,7 +10,7 @@ Building brands, web products, and local-first AI agents.
 <br />
 
 <a href="https://seoharo.kro.kr/"><img src="https://img.shields.io/badge/Portfolio-111111?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-<a href="https://github.com/haroseo"><img src="https://img.shields.io/badge/GitHub-111111?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://github.com/Se0pi"><img src="https://img.shields.io/badge/GitHub-111111?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
 <a href="https://www.linkedin.com/in/%ED%95%98%EB%A3%A8-%EC%84%9C-906383419/"><img src="https://img.shields.io/badge/LinkedIn-111111?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:seoharo0111@gmail.com"><img src="https://img.shields.io/badge/Email-111111?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 
@@ -40,7 +40,7 @@ I design brands, build web products, and create local-first AI agents — from v
 |:--|:--|:--|
 | **Nully** | 로컬 우선 Rust AI 에이전트 (v2 · v3 — CDP / MCP / 5-day Recovery Vault) | `private` |
 | **Portfolio** | 브랜드·제품 포트폴리오 | [seoharo.kro.kr](https://seoharo.kro.kr/) |
-| **PackinWeb** | 웹 기능 허브 — 디자인 용어, 프롬프트, 도구를 한곳에 | [GitHub](https://github.com/haroseo/PackinWeb) |
+| **PackinWeb** | 웹 기능 허브 — 디자인 용어, 프롬프트, 도구를 한곳에 | [GitHub](https://github.com/Se0pi/PackinWeb) |
 | **훈민정음 · 나랏말싸미** | 한글 타자 연습 웹 경험 | [훈민정음.kro.kr](https://xn--lg3by0shrak48b.kro.kr/) |
 | **Design-Pick** | 디자이너를 위한 큐레이션 컬러 팔레트 도구 | [designs.kro.kr](https://designs.kro.kr/) |
 
@@ -87,12 +87,12 @@ I design brands, build web products, and create local-first AI agents — from v
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=haroseo&show_icons=true&hide_border=true&bg_color=111111&title_color=FFFFFF&icon_color=FFFFFF&text_color=FFFFFF&count_private=true" height="165" alt="GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=haroseo&layout=compact&hide_border=true&bg_color=111111&title_color=FFFFFF&text_color=FFFFFF" height="165" alt="Top languages" />
+<img src="https://github-readme-stats.vercel.app/api?username=Se0pi&show_icons=true&hide_border=true&bg_color=111111&title_color=FFFFFF&icon_color=FFFFFF&text_color=FFFFFF&count_private=true" height="165" alt="GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Se0pi&layout=compact&hide_border=true&bg_color=111111&title_color=FFFFFF&text_color=FFFFFF" height="165" alt="Top languages" />
 
 <br />
 
-<img src="https://streak-stats.demolab.com?user=haroseo&hide_border=true&background=111111&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=888888" alt="GitHub streak" />
+<img src="https://streak-stats.demolab.com?user=Se0pi&hide_border=true&background=111111&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=888888" alt="GitHub streak" />
 
 </div>
 
@@ -111,7 +111,7 @@ I design brands, build web products, and create local-first AI agents — from v
 <br />
 <br />
 
-![Profile Views](https://komarev.com/ghpvc/?username=haroseo&color=111111&style=flat-square&label=PROFILE+VIEWS)
+![Profile Views](https://komarev.com/ghpvc/?username=Se0pi&color=111111&style=flat-square&label=PROFILE+VIEWS)
 
 </div>
 
