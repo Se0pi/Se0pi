@@ -1,6 +1,6 @@
 <div align="center">
 
-# SEOPI
+# Se0pi
 
 **Brand Designer · Developer · Entrepreneur**
 
@@ -105,7 +105,7 @@ I design brands, build web products, and create local-first AI agents — from v
 <a href="https://seoharo.kro.kr/"><img src="https://img.shields.io/badge/Website-seoharo.kro.kr-111111?style=flat-square&labelColor=111111" alt="Website" /></a>
 <a href="https://www.figma.com/@seoharo"><img src="https://img.shields.io/badge/Figma-@seoharo-111111?style=flat-square&labelColor=111111&logo=figma&logoColor=white" alt="Figma" /></a>
 <a href="https://www.instagram.com/tooday.zip/"><img src="https://img.shields.io/badge/Instagram-@tooday.zip-111111?style=flat-square&labelColor=111111&logo=instagram&logoColor=white" alt="Instagram" /></a>
-<a href="https://www.linkedin.com/in/%ED%95%98%EB%A3%A8-%EC%84%9C-906383419/"><img src="https://img.shields.io/badge/LinkedIn-SEOPI-111111?style=flat-square&labelColor=111111&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/%ED%95%98%EB%A3%A8-%EC%84%9C-906383419/"><img src="https://img.shields.io/badge/LinkedIn-Se0pi-111111?style=flat-square&labelColor=111111&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:seoharo0111@gmail.com"><img src="https://img.shields.io/badge/Email-seoharo0111%40gmail.com-111111?style=flat-square&labelColor=111111&logo=gmail&logoColor=white" alt="Email" /></a>
 
 <br />
@@ -119,7 +119,7 @@ I design brands, build web products, and create local-first AI agents — from v
 
 <div align="center">
 
-<sub>© 2026 SEOPI · Brand Designer · Developer · Entrepreneur</sub>
+<sub>© 2026 Se0pi · Brand Designer · Developer · Entrepreneur</sub>
 
 </div>
 
