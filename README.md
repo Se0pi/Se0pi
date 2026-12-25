@@ -1,126 +1,106 @@
 <div align="center">
 
+<img src="assets/seopi.svg" width="96" height="96" alt="Seopi — Se0pi mascot" />
+
 # Se0pi
 
 **Brand Designer · Developer · Entrepreneur**
 
-아이디어를 브랜드로, 브랜드를 실제로 작동하는 시스템으로 만듭니다.
-Building brands, web products, and local-first AI agents.
+아이디어를 브랜드로, 브랜드를 실제로 작동하는 시스템으로 — *I design brands, build web products, and craft local-first AI.*
 
 <br />
 
-<a href="https://seoharo.kro.kr/"><img src="https://img.shields.io/badge/Portfolio-111111?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-<a href="https://github.com/Se0pi"><img src="https://img.shields.io/badge/GitHub-111111?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="https://www.linkedin.com/in/%ED%95%98%EB%A3%A8-%EC%84%9C-906383419/"><img src="https://img.shields.io/badge/LinkedIn-111111?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:seoharo0111@gmail.com"><img src="https://img.shields.io/badge/Email-111111?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://seoharo.kro.kr/"><img src="https://img.shields.io/badge/Portfolio-2D333B?style=flat&logo=googlechrome&logoColor=white&labelColor=2D333B" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/%ED%95%98%EB%A3%A8-%EC%84%9C-906383419/"><img src="https://img.shields.io/badge/LinkedIn-2D333B?style=flat&logo=linkedin&logoColor=white&labelColor=2D333B" alt="LinkedIn" /></a>
+<a href="https://www.instagram.com/tooday.zip/"><img src="https://img.shields.io/badge/Instagram-2D333B?style=flat&logo=instagram&logoColor=white&labelColor=2D333B" alt="Instagram" /></a>
+<a href="mailto:seoharo0111@gmail.com"><img src="https://img.shields.io/badge/Email-2D333B?style=flat&logo=gmail&logoColor=white&labelColor=2D333B" alt="Email" /></a>
 
 </div>
 
----
+## Now
 
-## `NOW`
+브랜드 디자인·웹 제품·로컬 우선 AI 에이전트를 설계하고 직접 빌드합니다.  
+Currently building **Nully** — a private, local-first AI agent in Rust — alongside brand systems and web products.
 
-**브랜드 디자인, 웹 제품, 로컬 우선 AI 에이전트**를 만듭니다. 디자인으로 방향을 잡고, 코드로 직접 빌드하고, 실제로 작동하는 시스템으로 마무리합니다.
+## Selected Work
 
-I design brands, build web products, and create local-first AI agents — from visual direction to working systems.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-## `WHAT I DO`
+**Nully** `private`<br>
+<sub>로컬 우선 Rust AI 에이전트 — CDP · MCP · 5-day Recovery Vault</sub>
 
-|  |  |
-|:--|:--|
-| **01 · Brand** | 브랜드 아이덴티티부터 말투, 화면, 경험까지 하나의 흐름으로 설계합니다. |
-| **02 · Product** | 웹 서비스와 도구를 기획하고, 배포하고, 피드백으로 다듬습니다. |
-| **03 · Systems** | 로컬 우선 AI 에이전트와 자동화로 반복을 줄이고 구조를 만듭니다. |
+</td>
+<td width="50%" valign="top">
 
-<br />
+**[Portfolio](https://seoharo.kro.kr/)**<br>
+<sub>브랜드 · 웹 제품 포트폴리오 — seoharo.kro.kr</sub>
 
-## `FEATURED` · 대표 프로젝트
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-| Project | What it is | Link |
+**[PackinWeb](https://github.com/Se0pi/PackinWeb)**<br>
+<sub>웹 기능 허브 — 디자인 용어 · 프롬프트 · 도구</sub>
+
+</td>
+<td width="50%" valign="top">
+
+**[훈민정음 · 나랏말싸미](https://xn--lg3by0shrak48b.kro.kr/)**<br>
+<sub>한글 타자 연습 웹 경험 — 훈민정음.kro.kr</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**[Design-Pick](https://designs.kro.kr/)**<br>
+<sub>디자이너를 위한 큐레이션 컬러 팔레트 — designs.kro.kr</sub>
+
+</td>
+<td width="50%" valign="top">
+
+**More**<br>
+<sub>[Design-Graphy](https://designgraphy.pages.dev/) · FormulaZIP · INWIDE · JobSearching</sub>
+
+</td>
+</tr>
+</table>
+
+**Past / Handed off** &nbsp;·&nbsp; <sub>RoFolder · Limited™ (founded &amp; handed off)</sub>
+
+## Capabilities & Stack
+
+| Brand & Design | Product & Code | AI & Systems |
 |:--|:--|:--|
-| **Nully** | 로컬 우선 Rust AI 에이전트 (v2 · v3 — CDP / MCP / 5-day Recovery Vault) | `private` |
-| **Portfolio** | 브랜드·제품 포트폴리오 | [seoharo.kro.kr](https://seoharo.kro.kr/) |
-| **PackinWeb** | 웹 기능 허브 — 디자인 용어, 프롬프트, 도구를 한곳에 | [GitHub](https://github.com/Se0pi/PackinWeb) |
-| **훈민정음 · 나랏말싸미** | 한글 타자 연습 웹 경험 | [훈민정음.kro.kr](https://xn--lg3by0shrak48b.kro.kr/) |
-| **Design-Pick** | 디자이너를 위한 큐레이션 컬러 팔레트 도구 | [designs.kro.kr](https://designs.kro.kr/) |
+| Brand Identity<br>Design Systems<br>UI/UX<br>Figma | Rust · TypeScript<br>React · HTML/CSS<br>Python<br>GitHub Actions | Local-first AI<br>AI Agents<br>MCP<br>CDP |
 
-### Other Projects
-
-| Project | One-line |
-|:--|:--|
-| **Design-Graphy** | 국내외 기업·대학의 디자인 가이드를 모은 레퍼런스 아카이브 |
-| **FormulaZIP** | 수학·과학 공식을 찾아보는 공식집 |
-| **INWIDE** | 영화 산업 회사 INWIDE 소개 사이트 |
-| **JobSearching** | 학생을 위한 직업 탐색·진로 안내 사이트 |
-
-**Past / Handed off** — `RoFolder` · `Limited™` (founded & handed off)
-
-<br />
-
-## `STACK`
+## GitHub Activity
 
 <div align="center">
 
-**Design**  
-<img src="https://img.shields.io/badge/Figma-111111?style=flat-square&logo=figma&logoColor=white" alt="Figma" />
-<img src="https://img.shields.io/badge/Brand%20Identity-111111?style=flat-square&logoColor=white" alt="Brand Identity" />
-<img src="https://img.shields.io/badge/UI%2FUX-111111?style=flat-square&logoColor=white" alt="UI/UX" />
-
-**Build**  
-<img src="https://img.shields.io/badge/Rust-111111?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
-<img src="https://img.shields.io/badge/TypeScript-111111?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-<img src="https://img.shields.io/badge/Python-111111?style=flat-square&logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/React-111111?style=flat-square&logo=react&logoColor=white" alt="React" />
-<img src="https://img.shields.io/badge/HTML%2FCSS-111111?style=flat-square&logoColor=white" alt="HTML/CSS" />
-
-**AI &amp; Systems**  
-<img src="https://img.shields.io/badge/Local--first%20AI-111111?style=flat-square&logoColor=white" alt="Local-first AI" />
-<img src="https://img.shields.io/badge/MCP-111111?style=flat-square&logoColor=white" alt="MCP" />
-<img src="https://img.shields.io/badge/CDP-111111?style=flat-square&logoColor=white" alt="CDP" />
-<img src="https://img.shields.io/badge/GitHub%20Actions-111111?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Se0pi&show_icons=true&hide=stars,issues&hide_rank=true&hide_border=true&border_radius=12&bg_color=161B22&title_color=E6EDF3&icon_color=E6EDF3&text_color=8B949E" />
+  <img height="165" alt="Se0pi GitHub stats" src="https://github-readme-stats.vercel.app/api?username=Se0pi&show_icons=true&hide=stars,issues&hide_rank=true&hide_border=true&border_radius=12&bg_color=F6F8FA&title_color=1F2328&icon_color=1F2328&text_color=57606A" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Se0pi&layout=compact&langs_count=5&hide_border=true&border_radius=12&bg_color=161B22&title_color=E6EDF3&text_color=8B949E" />
+  <img height="165" alt="Se0pi top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Se0pi&layout=compact&langs_count=5&hide_border=true&border_radius=12&bg_color=F6F8FA&title_color=1F2328&text_color=57606A" />
+</picture>
 
 <br />
 
-## `GITHUB` · 기록
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Se0pi&hide_border=true&border_radius=12&background=161B22&ring=E6EDF3&fire=E6EDF3&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=8B949E&sideLabels=8B949E&dates=6E7681" />
+  <img width="495" alt="Se0pi GitHub streak" src="https://streak-stats.demolab.com?user=Se0pi&hide_border=true&border_radius=12&background=F6F8FA&ring=1F2328&fire=1F2328&currStreakNum=1F2328&sideNums=1F2328&currStreakLabel=57606A&sideLabels=57606A&dates=8B949E" />
+</picture>
+
+</div>
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Se0pi&show_icons=true&hide_border=true&bg_color=111111&title_color=FFFFFF&icon_color=FFFFFF&text_color=FFFFFF&count_private=true" height="165" alt="GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Se0pi&layout=compact&hide_border=true&bg_color=111111&title_color=FFFFFF&text_color=FFFFFF" height="165" alt="Top languages" />
-
-<br />
-
-<img src="https://streak-stats.demolab.com?user=Se0pi&hide_border=true&background=111111&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=888888" alt="GitHub streak" />
+<sub>© 2026 Se0pi</sub>
 
 </div>
-
-<br />
-
-## `LINKS` · 연결하기
-
-<div align="center">
-
-<a href="https://seoharo.kro.kr/"><img src="https://img.shields.io/badge/Website-seoharo.kro.kr-111111?style=flat-square&labelColor=111111" alt="Website" /></a>
-<a href="https://www.figma.com/@seoharo"><img src="https://img.shields.io/badge/Figma-@seoharo-111111?style=flat-square&labelColor=111111&logo=figma&logoColor=white" alt="Figma" /></a>
-<a href="https://www.instagram.com/tooday.zip/"><img src="https://img.shields.io/badge/Instagram-@tooday.zip-111111?style=flat-square&labelColor=111111&logo=instagram&logoColor=white" alt="Instagram" /></a>
-<a href="https://www.linkedin.com/in/%ED%95%98%EB%A3%A8-%EC%84%9C-906383419/"><img src="https://img.shields.io/badge/LinkedIn-Se0pi-111111?style=flat-square&labelColor=111111&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:seoharo0111@gmail.com"><img src="https://img.shields.io/badge/Email-seoharo0111%40gmail.com-111111?style=flat-square&labelColor=111111&logo=gmail&logoColor=white" alt="Email" /></a>
-
-<br />
-<br />
-
-![Profile Views](https://komarev.com/ghpvc/?username=Se0pi&color=111111&style=flat-square&label=PROFILE+VIEWS)
-
-</div>
-
----
-
-<div align="center">
-
-<sub>© 2026 Se0pi · Brand Designer · Developer · Entrepreneur</sub>
-
-</div>
-
-<!-- Portfolio: https://seoharo.kro.kr/ -->
