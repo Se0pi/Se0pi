@@ -82,7 +82,7 @@ Currently building **Nully** — a private, local-first AI agent in Rust — alo
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Se0pi&show_icons=true&hide=stars,issues&hide_rank=true&hide_border=true&border_radius=12&bg_color=161B22&title_color=E6EDF3&icon_color=E6EDF3&text_color=8B949E" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Se0pi&show_icons=true&hide=stars%2Cissues&hide_rank=true&hide_border=true&border_radius=12&bg_color=161B22&title_color=E6EDF3&icon_color=E6EDF3&text_color=8B949E" />
   <img height="165" alt="Se0pi GitHub stats" src="https://github-readme-stats.vercel.app/api?username=Se0pi&show_icons=true&hide=stars,issues&hide_rank=true&hide_border=true&border_radius=12&bg_color=00000000&title_color=6E7681&icon_color=6E7681&text_color=6E7681" />
 </picture>
 <picture>
